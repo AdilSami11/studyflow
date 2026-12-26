@@ -19,14 +19,21 @@ export const metadata: Metadata = {
     "Your distraction-free workspace for planning tasks and reviewing flashcards.",
 };
 
-export default function RootLayout({ children }: LayoutProps<"/">) {
+export default function RootLayout({
+  children,
+}: Readonly<{
+  children: React.ReactNode;
+}>) {
   return (
     <html
       lang="en"
       className={`${geistSans.variable} ${geistMono.variable} h-full antialiased`}
     >
-      <body className="min-h-screen flex bg-slate-50 text-slate-900">
+      <body
+        className={`${geistSans.className} min-h-screen flex bg-slate-50 text-slate-900`}
+      >
         <Sidebar />
+
         <main className="flex-1 p-8 overflow-y-auto">{children}</main>
       </body>
     </html>
