@@ -10,7 +10,7 @@ import {
 const Sidebar = () => {
   return (
     <>
-      <div className="w-64 min-h-screen bg-[#121216] text-white p-5">
+      <div className="w-60 min-h-screen bg-[#121216] text-white p-5">
         <h1 className="text-2xl font-bold mb-8">
           Study<span className="text-lime-400">Flow</span>
         </h1>

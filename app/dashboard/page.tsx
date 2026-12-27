@@ -1,7 +1,7 @@
 const Page = () => {
   return (
     <>
-      <div>
+      <div className="p-1.5">
         <h1>StudyFlow Dashboard</h1>
         <p>Welcome to your study workspace.</p>
       </div>
